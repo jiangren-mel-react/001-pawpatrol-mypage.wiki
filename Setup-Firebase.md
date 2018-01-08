@@ -1,0 +1,1 @@
+[firebase get started](https://firebase.google.com/docs/hosting/quickstart)
